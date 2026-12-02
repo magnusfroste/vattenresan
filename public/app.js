@@ -62,7 +62,7 @@
     hav: '<path d="M3 9c3-2 5 2 8 0s5-2 7 0M3 15c3-2 5 2 8 0s5-2 7 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
     stopp: '<circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M6.6 17.4 17.4 6.6" stroke="currentColor" stroke-width="2.1"/>',
     bort: '<path d="M5 12h11M12 7.5 16.5 12 12 16.5M18 5.5v13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
-    svamp: '<path d="M5 11a7 7 0 0 1 14 0z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M10 11v7.5h4V11" fill="none" stroke="currentColor" stroke-width="2.1"/>',
+    svamp: '<rect x="3.5" y="6" width="17" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="8" cy="10" r="1.4" fill="currentColor"/><circle cx="13" cy="9.5" r="1" fill="currentColor"/><circle cx="16.5" cy="12.5" r="1.4" fill="currentColor"/><circle cx="10.5" cy="14" r="1.1" fill="currentColor"/>',
     brunn: '<rect x="4.5" y="6.5" width="15" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M8 9.5v5M12 9.5v5M16 9.5v5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
     ror: '<path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
     yta: '<path d="M3 8h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7 13v4M13 13v4M17 13v4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
